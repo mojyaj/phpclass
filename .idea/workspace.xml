@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AnalysisUIOptions">
+    <option name="SCOPE_TYPE" value="3" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3593b18f-266f-4ad8-8391-ecd2b9963d39" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_DATA_SOURCES" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+    <option name="HIDDEN_KINDS">
+      <set />
+    </option>
+    <expand>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="phpclass@10.6.97.223" type="feb32156:DbDataSourceImpl" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="phpclass@10.6.97.223" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="phpclass@10.6.97.223" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="phpclass: schema" type="76f4a085:MysqlImplModel$Schema" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="phpclass@10.6.97.223" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="phpclass: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="race: table" type="285a2a93:MysqlImplModel$Table" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="FavoritesManager">
+    <favorites_list name="phpclass" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="1X5mO7tVUazN0BYCXsfy6tSe7x5" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DatabaseDriversLRU" value="mysql" />
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="true" />
+    <property name="WebServerToolWindowPanel.toolwindow.highlight.mappings" value="true" />
+    <property name="WebServerToolWindowPanel.toolwindow.highlight.symlinks" value="true" />
+    <property name="WebServerToolWindowPanel.toolwindow.show.date" value="false" />
+    <property name="WebServerToolWindowPanel.toolwindow.show.permissions" value="false" />
+    <property name="WebServerToolWindowPanel.toolwindow.show.size" value="false" />
+    <property name="full.screen.before.presentation.mode" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/html/site/application/views/public/admin" />
+    <property name="run.code.analysis.last.selected.profile" value="pProject Default" />
+    <property name="settings.editor.selected.configurable" value="editor.preferences.fonts.default" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\Documents\phpclass\html" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\user\Documents\phpclass\html\site\application\views\public\admin" />
+      <recent name="C:\Users\user\Documents\phpclass\html\site\application\models" />
+      <recent name="C:\Users\user\Documents\phpclass\html\site\assets\img" />
+      <recent name="C:\Users\user\Documents\phpclass\html\site\assets" />
+      <recent name="C:\Users\user\Documents\phpclass\html\site\application\controllers" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="customersupdate.php" type="PhpLocalRunConfigurationType" factoryName="PHP Console" temporary="true" path="$PROJECT_DIR$/html/customers/customersupdate.php">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="PHP Script.customersupdate.php" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <treeState>
+            <expand>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="root:phpclass@10.6.97.50" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="root:phpclass@10.6.97.50" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+                <item name="com.intellij.database.console.session.MessageBusSession@6eb5aa80" type="9fbbdea:ServiceModel$ServiceNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="root:phpclass@10.6.97.50" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+                <item name="com.intellij.database.console.session.MessageBusSession@43ffcd75" type="9fbbdea:ServiceModel$ServiceNode" />
+              </path>
+            </expand>
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3593b18f-266f-4ad8-8391-ecd2b9963d39" name="Default Changelist" comment="" />
+      <created>1580344294500</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1580344294500</updated>
+      <workItem from="1580344295810" duration="5661000" />
+      <workItem from="1580354124910" duration="3199000" />
+      <workItem from="1580945648251" duration="3232000" />
+      <workItem from="1580948941310" duration="8353000" />
+      <workItem from="1580961231948" duration="627000" />
+      <workItem from="1581194535082" duration="4567000" />
+      <workItem from="1581394727219" duration="1427000" />
+      <workItem from="1581550751926" duration="10158000" />
+      <workItem from="1581568903581" duration="4387000" />
+      <workItem from="1581646166334" duration="3265000" />
+      <workItem from="1581649478321" duration="1127000" />
+      <workItem from="1581895352609" duration="7034000" />
+      <workItem from="1582153373488" duration="10697000" />
+      <workItem from="1582168175162" duration="1934000" />
+      <workItem from="1582221666667" duration="9335000" />
+      <workItem from="1582241355771" duration="326000" />
+      <workItem from="1582759856438" duration="7371000" />
+      <workItem from="1582768591759" duration="2339000" />
+      <workItem from="1582931883350" duration="14373000" />
+      <workItem from="1582946445232" duration="13597000" />
+      <workItem from="1583013225953" duration="32000" />
+      <workItem from="1583354967746" duration="14531000" />
+      <workItem from="1583377400471" duration="10421000" />
+      <workItem from="1583814328580" duration="1022000" />
+      <workItem from="1583897587831" duration="6163000" />
+      <workItem from="1583942465392" duration="2258000" />
+      <workItem from="1583966161909" duration="5891000" />
+      <workItem from="1583972171017" duration="2576000" />
+      <workItem from="1585506284005" duration="8977000" />
+      <workItem from="1585782096116" duration="792000" />
+      <workItem from="1585782913041" duration="12555000" />
+      <workItem from="1586218571309" duration="16811000" />
+      <workItem from="1586385193216" duration="12237000" />
+      <workItem from="1586657113265" duration="9827000" />
+      <workItem from="1586990420062" duration="11722000" />
+      <workItem from="1587002637063" duration="9497000" />
+      <workItem from="1587029364065" duration="2430000" />
+      <workItem from="1587594680584" duration="9743000" />
+      <workItem from="1588199751283" duration="13575000" />
+      <workItem from="1588401706476" duration="340000" />
+      <workItem from="1588732741458" duration="8266000" />
+      <workItem from="1588783673792" duration="8583000" />
+      <workItem from="1588804493171" duration="11972000" />
+      <workItem from="1589409010903" duration="12943000" />
+      <workItem from="1589611319948" duration="596000" />
+    </task>
+    <task id="LOCAL-00001" summary="initial commit">
+      <created>1580344616266</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1580344616266</updated>
+    </task>
+    <task id="LOCAL-00002" summary="comments added commit">
+      <created>1580344785877</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1580344785877</updated>
+    </task>
+    <task id="LOCAL-00003" summary="comments added commit">
+      <created>1580347961419</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1580347961419</updated>
+    </task>
+    <task id="LOCAL-00004" summary="css commit">
+      <created>1580348615724</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1580348615724</updated>
+    </task>
+    <task id="LOCAL-00005" summary="css body commit">
+      <created>1580348976973</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1580348976973</updated>
+    </task>
+    <task id="LOCAL-00006" summary="css commit4">
+      <created>1580349280256</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1580349280256</updated>
+    </task>
+    <task id="LOCAL-00007" summary="css commit4">
+      <created>1580349980230</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1580349980230</updated>
+    </task>
+    <task id="LOCAL-00008" summary="html folder commit">
+      <created>1580350667022</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1580350667022</updated>
+    </task>
+    <task id="LOCAL-00009" summary="pics commit">
+      <created>1580356290094</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1580356290094</updated>
+    </task>
+    <task id="LOCAL-00010" summary="all done commit">
+      <created>1580356874197</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1580356874197</updated>
+    </task>
+    <task id="LOCAL-00011" summary="all done commit">
+      <created>1580948621373</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1580948621373</updated>
+    </task>
+    <task id="LOCAL-00012" summary="includes dir commit">
+      <created>1580956419456</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1580956419456</updated>
+    </task>
+    <task id="LOCAL-00013" summary="includes dir 2 commit">
+      <created>1580956515626</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1580956515626</updated>
+    </task>
+    <task id="LOCAL-00014" summary="All html changes commit">
+      <created>1580957552188</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1580957552188</updated>
+    </task>
+    <task id="LOCAL-00015" summary="magic8ball.php commit">
+      <created>1581560021925</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1581560021925</updated>
+    </task>
+    <task id="LOCAL-00016" summary="initial commit">
+      <created>1581562635018</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1581562635018</updated>
+    </task>
+    <task id="LOCAL-00017" summary="All html changes commit">
+      <created>1582153547892</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1582153547892</updated>
+    </task>
+    <task id="LOCAL-00018" summary="All html changes commit">
+      <created>1582162170216</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1582162170216</updated>
+    </task>
+    <task id="LOCAL-00019" summary="All html changes commit">
+      <created>1582167105334</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1582167105334</updated>
+    </task>
+    <task id="LOCAL-00020" summary="created movieadd.php commit">
+      <created>1582766601558</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1582766601558</updated>
+    </task>
+    <task id="LOCAL-00021" summary="All html changes commit">
+      <created>1582934703166</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1582934703166</updated>
+    </task>
+    <task id="LOCAL-00022" summary="All html changes commit">
+      <created>1583013245464</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1583013245464</updated>
+    </task>
+    <task id="LOCAL-00023" summary="class notes wk7 commit">
+      <created>1583375426666</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1583375426666</updated>
+    </task>
+    <task id="LOCAL-00024" summary="class notes wk8 commit">
+      <created>1583974681651</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1583974681651</updated>
+    </task>
+    <task id="LOCAL-00025" summary="Fix DB &amp; php codes commit">
+      <created>1585517051826</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1585517051826</updated>
+    </task>
+    <task id="LOCAL-00026" summary="Fix DB &amp; php codes commit">
+      <created>1585895595480</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1585895595480</updated>
+    </task>
+    <task id="LOCAL-00027" summary="Wk11 Assignments Done Commit">
+      <created>1586234494842</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1586234494842</updated>
+    </task>
+    <task id="LOCAL-00028" summary="Wk11 Assignments Done Commit">
+      <created>1586393772697</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1586393772697</updated>
+    </task>
+    <task id="LOCAL-00029" summary="wk14 CodeIgniter FrameWork">
+      <created>1588213494224</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1588213494224</updated>
+    </task>
+    <task id="LOCAL-00030" summary="Complete wk15 Assignment">
+      <created>1588741198820</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1588741198820</updated>
+    </task>
+    <task id="LOCAL-00031" summary="Complete wk15 Assignment">
+      <created>1588805889334</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1588805889334</updated>
+    </task>
+    <task id="LOCAL-00032" summary="Complete wk15 Assignment">
+      <created>1588808822672</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1588808822672</updated>
+    </task>
+    <task id="LOCAL-00033" summary="Complete wk15 Assignment">
+      <created>1588811478648</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1588811478648</updated>
+    </task>
+    <task id="LOCAL-00034" summary="wk16 upload">
+      <created>1588857467704</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1588857467704</updated>
+    </task>
+    <task id="LOCAL-00035" summary="wk16 Assignment Admin UI">
+      <created>1588861150555</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1588861150555</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Wk 16 Final Lesson">
+      <created>1589421920628</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1589421920628</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="COLUMN_ORDER" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="comments added commit" />
+    <MESSAGE value="css commit" />
+    <MESSAGE value="css body commit" />
+    <MESSAGE value="css commit4" />
+    <MESSAGE value="html folder commit" />
+    <MESSAGE value="pics commit" />
+    <MESSAGE value="all done commit" />
+    <MESSAGE value="includes dir commit" />
+    <MESSAGE value="includes dir 2 commit" />
+    <MESSAGE value="magic8ball.php commit" />
+    <MESSAGE value="initial commit" />
+    <MESSAGE value="created movieadd.php commit" />
+    <MESSAGE value="All html changes commit" />
+    <MESSAGE value="class notes wk7 commit" />
+    <MESSAGE value="class notes wk8 commit" />
+    <MESSAGE value="Fix DB &amp; php codes commit" />
+    <MESSAGE value="Wk11 Assignments Done Commit" />
+    <MESSAGE value="wk14 CodeIgniter FrameWork" />
+    <MESSAGE value="Complete wk15 Assignment" />
+    <MESSAGE value="wk16 upload" />
+    <MESSAGE value="wk16 Assignment Admin UI" />
+    <MESSAGE value="Wk 16 Final Lesson" />
+    <option name="LAST_COMMIT_MESSAGE" value="Wk 16 Final Lesson" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="465" y="15" key="#Deployment" timestamp="1589409045387">
+      <screen x="0" y="0" width="2544" height="1276" />
+    </state>
+    <state x="187" y="15" key="#Deployment/0.0.1205.1276@0.0.1205.1276" timestamp="1585782956026" />
+    <state x="225" y="15" key="#Deployment/0.0.1243.1276@0.0.1243.1276" timestamp="1588735608446" />
+    <state x="201" y="15" key="#Deployment/0.0.1292.1276@0.0.1292.1276" timestamp="1585887964461" />
+    <state x="237" y="15" key="#Deployment/0.0.1308.1276@0.0.1308.1276" timestamp="1588804531506" />
+    <state x="242" y="15" key="#Deployment/0.0.1322.1276@0.0.1322.1276" timestamp="1586385205910" />
+    <state x="261" y="15" key="#Deployment/0.0.1427.1276@0.0.1427.1276" timestamp="1587002690233" />
+    <state x="274" y="15" key="#Deployment/0.0.1498.1276@0.0.1498.1276" timestamp="1582998902688" />
+    <state x="351" y="12" key="#Deployment/0.0.1920.1032@0.0.1920.1032" timestamp="1583366233831" />
+    <state x="351" y="11" key="#Deployment/0.0.1920.936@0.0.1920.936" timestamp="1582221679835" />
+    <state x="465" y="15" key="#Deployment/0.0.2544.1276@0.0.2544.1276" timestamp="1589409045387" />
+    <state x="468" y="15" key="#Deployment/0.0.2560.1292@0.0.2560.1292" timestamp="1586218886889" />
+    <state x="468" y="16" key="#Deployment/0.0.2560.1392@0.0.2560.1392" timestamp="1588855217248" />
+    <state x="95" y="0" key="#Notifications" timestamp="1585512322844">
+      <screen x="0" y="0" width="1205" height="1276" />
+    </state>
+    <state x="95" y="0" key="#Notifications/0.0.1205.1276@0.0.1205.1276" timestamp="1585512322844" />
+    <state x="542" y="157" width="700" height="607" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1589409066016">
+      <screen x="0" y="0" width="2544" height="1276" />
+    </state>
+    <state x="257" y="0" width="818" height="860" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1205.1276@0.0.1205.1276" timestamp="1585786046191" />
+    <state x="276" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1292.1276@0.0.1292.1276" timestamp="1585887973920" />
+    <state x="278" y="157" width="700" height="662" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1308.1276@0.0.1308.1276" timestamp="1588804667936" />
+    <state x="281" y="337" width="751" height="670" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1322.1276@0.0.1322.1276" timestamp="1586385223918" />
+    <state x="303" y="337" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1427.1276@0.0.1427.1276" timestamp="1587002716371" />
+    <state x="319" y="157" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582946495805" />
+    <state x="409" y="127" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1920.1032@0.0.1920.1032" timestamp="1583974718444" />
+    <state x="542" y="157" width="700" height="607" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.2544.1276@0.0.2544.1276" timestamp="1589409066016" />
+    <state x="545" y="159" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.2560.1292@0.0.2560.1292" timestamp="1588787372165" />
+    <state x="545" y="171" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.2560.1392@0.0.2560.1392" timestamp="1588855275863" />
+    <state x="678" y="306" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1581554825848">
+      <screen x="0" y="0" width="1920" height="1032" />
+    </state>
+    <state x="678" y="306" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1920.1032@0.0.1920.1032" timestamp="1581554825848" />
+    <state x="877" y="0" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog" timestamp="1587597246134">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="877" y="0" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog/0.0.2560.1392@0.0.2560.1392" timestamp="1587597246134" />
+    <state x="748" y="183" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1587604690080">
+      <screen x="0" y="0" width="2560" height="1292" />
+    </state>
+    <state x="748" y="183" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.2560.1292@0.0.2560.1292" timestamp="1587604690080" />
+    <state x="631" y="163" key="#customersupdate.php" timestamp="1583373115963">
+      <screen x="0" y="0" width="1920" height="1032" />
+    </state>
+    <state x="631" y="163" key="#customersupdate.php/0.0.1920.1032@0.0.1920.1032" timestamp="1583373115963" />
+    <state x="628" y="514" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1" timestamp="1589418831939">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="296" y="471" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.1205.1276@0.0.1205.1276" timestamp="1585516372789" />
+    <state x="317" y="471" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.1292.1276@0.0.1292.1276" timestamp="1585891860170" />
+    <state x="349" y="471" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.1423.1276@0.0.1423.1276" timestamp="1586665177383" />
+    <state x="350" y="471" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.1427.1276@0.0.1427.1276" timestamp="1586994852973" />
+    <state x="628" y="477" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.2560.1292@0.0.2560.1292" timestamp="1588788695724" />
+    <state x="628" y="514" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.2560.1392@0.0.2560.1392" timestamp="1589418831939" />
+    <state x="363" y="0" key="CommitChangelistDialog2" timestamp="1589421919567">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="162" y="0" key="CommitChangelistDialog2/0.0.1139.1276@0.0.1139.1276" timestamp="1586393772058" />
+    <state x="171" y="0" key="CommitChangelistDialog2/0.0.1205.1276@0.0.1205.1276" timestamp="1585517051099" />
+    <state x="183" y="0" key="CommitChangelistDialog2/0.0.1292.1276@0.0.1292.1276" timestamp="1585895594825" />
+    <state x="185" y="0" key="CommitChangelistDialog2/0.0.1308.1276@0.0.1308.1276" timestamp="1588811477883" />
+    <state x="202" y="0" key="CommitChangelistDialog2/0.0.1423.1276@0.0.1423.1276" timestamp="1586667686538" />
+    <state x="212" y="0" key="CommitChangelistDialog2/0.0.1498.1276@0.0.1498.1276" timestamp="1582934702308" />
+    <state x="272" y="0" key="CommitChangelistDialog2/0.0.1920.1032@0.0.1920.1032" timestamp="1583974680980" />
+    <state x="303" y="0" key="CommitChangelistDialog2/0.0.2134.933@0.0.2134.933" timestamp="1582153546863" />
+    <state x="363" y="0" key="CommitChangelistDialog2/0.0.2560.1292@0.0.2560.1292" timestamp="1588741197993" />
+    <state x="363" y="0" key="CommitChangelistDialog2/0.0.2560.1392@0.0.2560.1392" timestamp="1589421919567" />
+    <state width="296" height="234" key="DatabaseViewActions_Filter" timestamp="1585517269355">
+      <screen x="0" y="0" width="1205" height="1276" />
+    </state>
+    <state width="296" height="234" key="DatabaseViewActions_Filter/0.0.1205.1276@0.0.1205.1276" timestamp="1585517269355" />
+    <state width="839" height="339" key="GridCell.Tab.0.bottom" timestamp="1585891903893">
+      <screen x="0" y="0" width="1292" height="1276" />
+    </state>
+    <state width="778" height="339" key="GridCell.Tab.0.bottom/0.0.1205.1276@0.0.1205.1276" timestamp="1585786700287" />
+    <state width="839" height="339" key="GridCell.Tab.0.bottom/0.0.1292.1276@0.0.1292.1276" timestamp="1585891903893" />
+    <state width="839" height="339" key="GridCell.Tab.0.center" timestamp="1585891903893">
+      <screen x="0" y="0" width="1292" height="1276" />
+    </state>
+    <state width="778" height="339" key="GridCell.Tab.0.center/0.0.1205.1276@0.0.1205.1276" timestamp="1585786700287" />
+    <state width="839" height="339" key="GridCell.Tab.0.center/0.0.1292.1276@0.0.1292.1276" timestamp="1585891903893" />
+    <state width="839" height="339" key="GridCell.Tab.0.left" timestamp="1585891903877">
+      <screen x="0" y="0" width="1292" height="1276" />
+    </state>
+    <state width="778" height="339" key="GridCell.Tab.0.left/0.0.1205.1276@0.0.1205.1276" timestamp="1585786700287" />
+    <state width="839" height="339" key="GridCell.Tab.0.left/0.0.1292.1276@0.0.1292.1276" timestamp="1585891903877" />
+    <state width="839" height="339" key="GridCell.Tab.0.right" timestamp="1585891903893">
+      <screen x="0" y="0" width="1292" height="1276" />
+    </state>
+    <state width="778" height="339" key="GridCell.Tab.0.right/0.0.1205.1276@0.0.1205.1276" timestamp="1585786700287" />
+    <state width="839" height="339" key="GridCell.Tab.0.right/0.0.1292.1276@0.0.1292.1276" timestamp="1585891903893" />
+    <state width="263" height="707" key="HiddenNamespacesPopup" timestamp="1585782603158">
+      <screen x="0" y="0" width="1205" height="1276" />
+    </state>
+    <state width="263" height="707" key="HiddenNamespacesPopup/0.0.1205.1276@0.0.1205.1276" timestamp="1585782603158" />
+    <state width="263" height="571" key="HiddenNamespacesPopup/0.0.1920.1032@0.0.1920.1032" timestamp="1582766370034" />
+    <state x="448" y="496" key="NewPhpFileDialog" timestamp="1588808455027">
+      <screen x="0" y="0" width="1308" height="1276" />
+    </state>
+    <state x="448" y="496" key="NewPhpFileDialog/0.0.1308.1276@0.0.1308.1276" timestamp="1588808455027" />
+    <state x="453" y="496" key="NewPhpFileDialog/0.0.1322.1276@0.0.1322.1276" timestamp="1586388242926" />
+    <state x="513" y="496" key="NewPhpFileDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582932069566" />
+    <state x="658" y="401" key="NewPhpFileDialog/0.0.1920.1032@0.0.1920.1032" timestamp="1583967577859" />
+    <state x="872" y="496" key="NewPhpFileDialog/0.0.2544.1276@0.0.2544.1276" timestamp="1586658368388" />
+    <state x="877" y="502" key="NewPhpFileDialog/0.0.2560.1292@0.0.2560.1292" timestamp="1586220659207" />
+    <state x="0" y="0" key="SettingsEditor" timestamp="1585510086260">
+      <screen x="0" y="0" width="1205" height="1276" />
+    </state>
+    <state x="0" y="0" key="SettingsEditor/0.0.1205.1276@0.0.1205.1276" timestamp="1585510086260" />
+    <state x="0" y="0" key="SettingsEditor/0.0.1920.1032@0.0.1920.1032" timestamp="1583366727256" />
+    <state width="623" height="498" key="SwitcherDM" timestamp="1582932432906">
+      <screen x="0" y="0" width="1498" height="1276" />
+    </state>
+    <state width="623" height="498" key="SwitcherDM/0.0.1498.1276@0.0.1498.1276" timestamp="1582932432906" />
+    <state x="201" y="1" key="Vcs.Push.Dialog.v2" timestamp="1589421922562">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="90" y="1" key="Vcs.Push.Dialog.v2/0.0.1139.1276@0.0.1139.1276" timestamp="1586393775783" />
+    <state x="95" y="1" key="Vcs.Push.Dialog.v2/0.0.1205.1276@0.0.1205.1276" timestamp="1585517054886" />
+    <state x="102" y="1" key="Vcs.Push.Dialog.v2/0.0.1292.1276@0.0.1292.1276" timestamp="1585895601587" />
+    <state x="103" y="1" key="Vcs.Push.Dialog.v2/0.0.1308.1276@0.0.1308.1276" timestamp="1588811481456" />
+    <state x="112" y="1" key="Vcs.Push.Dialog.v2/0.0.1423.1276@0.0.1423.1276" timestamp="1586667690049" />
+    <state x="118" y="1" key="Vcs.Push.Dialog.v2/0.0.1498.1276@0.0.1498.1276" timestamp="1582934705007" />
+    <state x="151" y="1" key="Vcs.Push.Dialog.v2/0.0.1920.1032@0.0.1920.1032" timestamp="1583974684311" />
+    <state x="168" y="1" key="Vcs.Push.Dialog.v2/0.0.2134.933@0.0.2134.933" timestamp="1582153550770" />
+    <state x="202" y="1" key="Vcs.Push.Dialog.v2/0.0.2560.1292@0.0.2560.1292" timestamp="1588741201846" />
+    <state x="201" y="1" key="Vcs.Push.Dialog.v2/0.0.2560.1392@0.0.2560.1392" timestamp="1589421922562" />
+    <state x="466" y="404" width="395" height="579" key="com.intellij.database.actions.DdlActions$DeleteProvider2$1" timestamp="1585506389340">
+      <screen x="0" y="0" width="1205" height="1276" />
+    </state>
+    <state x="466" y="404" width="395" height="579" key="com.intellij.database.actions.DdlActions$DeleteProvider2$1/0.0.1205.1276@0.0.1205.1276" timestamp="1585506389340" />
+    <state x="580" y="404" width="395" height="468" key="com.intellij.database.actions.DdlActions$DeleteProvider2$1/0.0.1498.1276@0.0.1498.1276" timestamp="1582933640809" />
+    <state x="743" y="327" width="395" height="378" key="com.intellij.database.actions.DdlActions$DeleteProvider2$1/0.0.1920.1032@0.0.1920.1032" timestamp="1583974760049" />
+    <state x="340" y="109" key="com.intellij.database.dbimport.ImportDialog" timestamp="1582934260760">
+      <screen x="0" y="0" width="1498" height="1276" />
+    </state>
+    <state x="340" y="109" key="com.intellij.database.dbimport.ImportDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582934260760" />
+    <state x="436" y="88" key="com.intellij.database.dbimport.ImportDialog/0.0.1920.1032@0.0.1920.1032" timestamp="1582169618580" />
+    <state x="831" y="345" key="com.intellij.database.dbimport.ImportUtil.MyDialog" timestamp="1588791741242">
+      <screen x="0" y="0" width="2560" height="1292" />
+    </state>
+    <state x="486" y="341" key="com.intellij.database.dbimport.ImportUtil.MyDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582934233850" />
+    <state x="623" y="276" key="com.intellij.database.dbimport.ImportUtil.MyDialog/0.0.1920.1032@0.0.1920.1032" timestamp="1582169607710" />
+    <state x="831" y="345" key="com.intellij.database.dbimport.ImportUtil.MyDialog/0.0.2560.1292@0.0.2560.1292" timestamp="1588791741242" />
+    <state x="1090" y="46" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog" timestamp="1589414204058">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="126" y="90" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.1205.1276@0.0.1205.1276" timestamp="1585784316799" />
+    <state x="135" y="90" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.1292.1276@0.0.1292.1276" timestamp="1585889803008" />
+    <state x="149" y="90" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.1427.1276@0.0.1427.1276" timestamp="1586992339075" />
+    <state x="638" y="42" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582934059704" />
+    <state x="818" y="34" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.1920.1032@0.0.1920.1032" timestamp="1583974723716" />
+    <state x="267" y="91" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.2560.1292@0.0.2560.1292" timestamp="1586226362073" />
+    <state x="1090" y="46" key="com.intellij.database.view.ui.AbstractDbRefactoringDialog/0.0.2560.1392@0.0.2560.1392" timestamp="1589414204058" />
+    <state x="537" y="204" key="com.intellij.database.view.ui.DbObjectDialog" timestamp="1582933497568">
+      <screen x="0" y="0" width="1498" height="1276" />
+    </state>
+    <state x="537" y="204" key="com.intellij.database.view.ui.DbObjectDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582933497568" />
+    <state x="0" y="1" width="550" height="533" key="com.intellij.ide.util.TipDialog" timestamp="1589613421398">
+      <screen x="0" y="0" width="2544" height="1276" />
+    </state>
+    <state x="328" y="324" width="550" height="533" key="com.intellij.ide.util.TipDialog/0.0.1205.1276@0.0.1205.1276" timestamp="1585782913917" />
+    <state x="356" y="324" width="550" height="533" key="com.intellij.ide.util.TipDialog/0.0.1308.1276@0.0.1308.1276" timestamp="1588804501613" />
+    <state x="357" y="317" key="com.intellij.ide.util.TipDialog/0.0.1313.1253@0.0.1313.1253" timestamp="1581649478961" />
+    <state x="360" y="324" width="550" height="533" key="com.intellij.ide.util.TipDialog/0.0.1322.1276@0.0.1322.1276" timestamp="1586385207788" />
+    <state x="389" y="324" width="550" height="533" key="com.intellij.ide.util.TipDialog/0.0.1427.1276@0.0.1427.1276" timestamp="1587002636695" />
+    <state x="408" y="324" key="com.intellij.ide.util.TipDialog/0.0.1498.1276@0.0.1498.1276" timestamp="1582946445028" />
+    <state x="409" y="324" key="com.intellij.ide.util.TipDialog/0.0.1502.1276@0.0.1502.1276" timestamp="1586218783019" />
+    <state x="523" y="262" key="com.intellij.ide.util.TipDialog/0.0.1920.1032@0.0.1920.1032" timestamp="1583972170843" />
+    <state x="523" y="238" key="com.intellij.ide.util.TipDialog/0.0.1920.936@0.0.1920.936" timestamp="1582221668644" />
+    <state x="581" y="236" key="com.intellij.ide.util.TipDialog/0.0.2134.933@0.0.2134.933" timestamp="1582153373912" />
+    <state x="0" y="1" key="com.intellij.ide.util.TipDialog/0.0.2544.1276@0.0.2544.1276" timestamp="1589613421398" />
+    <state x="697" y="327" key="com.intellij.ide.util.TipDialog/0.0.2560.1292@0.0.2560.1292" timestamp="1588732744828" />
+    <state x="0" y="1" width="640" height="431" key="com.intellij.ide.util.TipDialog/0.0.2560.1392@0.0.2560.1392" timestamp="1588401707976" />
+    <state x="445" y="89" key="com.intellij.openapi.editor.actions.MultiplePasteAction$ClipboardContentChooser" timestamp="1583973133278">
+      <screen x="0" y="0" width="1920" height="1032" />
+    </state>
+    <state x="445" y="89" key="com.intellij.openapi.editor.actions.MultiplePasteAction$ClipboardContentChooser/0.0.1920.1032@0.0.1920.1032" timestamp="1583973133278" />
+    <state x="1085" y="493" key="publish.login" timestamp="1589613451647">
+      <screen x="0" y="0" width="2544" height="1276" />
+    </state>
+    <state x="514" y="493" key="publish.login/0.0.1205.1276@0.0.1205.1276" timestamp="1585782264720" />
+    <state x="560" y="484" key="publish.login/0.0.1313.1253@0.0.1313.1253" timestamp="1581649505699" />
+    <state x="609" y="493" key="publish.login/0.0.1427.1276@0.0.1427.1276" timestamp="1586990767010" />
+    <state x="639" y="493" key="publish.login/0.0.1498.1276@0.0.1498.1276" timestamp="1582946483110" />
+    <state x="819" y="399" key="publish.login/0.0.1920.1032@0.0.1920.1032" timestamp="1583972202920" />
+    <state x="910" y="361" key="publish.login/0.0.2134.933@0.0.2134.933" timestamp="1582153421867" />
+    <state x="1085" y="493" key="publish.login/0.0.2544.1276@0.0.2544.1276" timestamp="1589613451647" />
+    <state x="1092" y="499" key="publish.login/0.0.2560.1292@0.0.2560.1292" timestamp="1588733934604" />
+    <state x="1092" y="538" key="publish.login/0.0.2560.1392@0.0.2560.1392" timestamp="1588401842398" />
+    <state x="185" y="0" width="872" height="1272" key="search.everywhere.popup" timestamp="1588735593185">
+      <screen x="0" y="0" width="1243" height="1276" />
+    </state>
+    <state x="179" y="0" width="844" height="1272" key="search.everywhere.popup/0.0.1205.1276@0.0.1205.1276" timestamp="1585785802845" />
+    <state x="185" y="0" width="872" height="1272" key="search.everywhere.popup/0.0.1243.1276@0.0.1243.1276" timestamp="1588735593185" />
+    <state x="212" y="0" width="1000" height="1272" key="search.everywhere.popup/0.0.1427.1276@0.0.1427.1276" timestamp="1587002680583" />
+    <state x="286" y="0" width="1344" height="1028" key="search.everywhere.popup/0.0.1920.1032@0.0.1920.1032" timestamp="1583367989615" />
+    <state x="381" y="0" width="1792" height="1287" key="search.everywhere.popup/0.0.2560.1292@0.0.2560.1292" timestamp="1581897980544" />
+  </component>
+</project>

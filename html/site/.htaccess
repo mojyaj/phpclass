@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /site/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+            #[QSA: Query String Append, L: Last rule to apply]
+RewriteRule ^ index.php [QSA,L]

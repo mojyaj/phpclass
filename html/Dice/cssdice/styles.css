@@ -1,0 +1,30 @@
+/* Style Sheet for Dice Game website */
+
+body {
+    background: url(../imgdice/backimg.jpg) no-repeat center fixed ;
+    background-size: cover;
+}
+
+.clearfix {
+    overflow: auto;
+}
+
+#you {
+    width: 100%;
+}
+
+#pc {
+    width: 100%;
+}
+
+img {
+    float: left;
+    position: sticky;
+    /*position: center;*/
+    /*left: 250px;*/
+}
+
+form {
+    padding-bottom: 20px;
+
+}
